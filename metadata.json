@@ -1,0 +1,6 @@
+{
+  "name": "SIMDOS - Sistem Informasi Manajemen Dosen Terpadu",
+  "description": "Sistem Informasi Manajemen Dosen Terpadu untuk pengelolaan data dosen, jadwal mengajar, rekam jejak Tridharma, bukti SK Dekan & kuesioner, serta cetak CV Form Riwayat Hidup (PDF).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
